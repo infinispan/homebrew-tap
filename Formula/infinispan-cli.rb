@@ -1,4 +1,4 @@
-# Generated with JReleaser 1.27.0 at 2026-12-18T21:00:00.307630304Z
+# Generated with JReleaser 1.27.0 at 2026-12-18T23:41:28.555001193Z
 
 class InfinispanCli < Formula
   desc "Command-line interface for Infinispan data grid"
@@ -6,16 +6,16 @@ class InfinispanCli < Formula
   license "Apache-2.0"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/infinispan/infinispan/releases/download/16.4.0.Dev01/infinispan-cli-16.4.0.Dev01-linux-aarch_64.zip"
-    sha256 "688c5280b83eca33cb802bc68134feca1a4c609957f7a2413becd6d98e7b3cce"
+    url "https://github.com/infinispan/infinispan/releases/download/16.4.0.Dev02/infinispan-cli-16.4.0.Dev02-linux-aarch_64.zip"
+    sha256 "fde34f8bd2d29e967d35277b828a83eac6ffaf67c3db20f0c3a57d5dfa4c6b8f"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/infinispan/infinispan/releases/download/16.4.0.Dev01/infinispan-cli-16.4.0.Dev01-linux-x86_64.zip"
-    sha256 "356f497ddde0841aedfe17fdb6aefa5c2a047df90609ace29f2a91f3ccae734c"
+    url "https://github.com/infinispan/infinispan/releases/download/16.4.0.Dev02/infinispan-cli-16.4.0.Dev02-linux-x86_64.zip"
+    sha256 "f966134298331dcfd4ac2c0ce5ad0d76e18fc74f0407c7c071884da11fa92db1"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/infinispan/infinispan/releases/download/16.4.0.Dev01/infinispan-cli-16.4.0.Dev01-osx-aarch_64.zip"
-    sha256 "19e34172c10e25540812a9b718ae2c3eda84a46a97873bdeced0b6f6f0324891"
+    url "https://github.com/infinispan/infinispan/releases/download/16.4.0.Dev02/infinispan-cli-16.4.0.Dev02-osx-aarch_64.zip"
+    sha256 "687fae5a9516239e0325ff5f79efbbdd76572f72cea8f5c12d718bc7dc191b36"
   end
 
   def install
@@ -39,6 +39,6 @@ class InfinispanCli < Formula
 
   test do
     output = shell_output("#{bin}/infinispan-cli --version")
-    assert_match "16.4.0.Dev01", output
+    assert_match "16.4.0.Dev02", output
   end
 end
